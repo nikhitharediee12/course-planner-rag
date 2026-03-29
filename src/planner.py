@@ -35,7 +35,7 @@ def intake_agent(query):
 
 
 # -------------------------
-# Retriever Agent (FIXED)
+# Retriever Agent 
 # -------------------------
 def retriever_agent(query):
     retriever = load_retriever()
@@ -52,7 +52,7 @@ def retriever_agent(query):
 
 
 # -------------------------
-# Extract Prerequisites (FIXED)
+# Extract Prerequisites
 # -------------------------
 def extract_prerequisites(text):
     lines = text.split("\n")
@@ -80,7 +80,7 @@ def extract_prerequisites(text):
 
 
 # -------------------------
-# Planner Agent (FULL FIX)
+# Planner Agent 
 # -------------------------
 import os
 import re
@@ -109,7 +109,7 @@ def planner_agent(docs, query):
         return None, None, None, None
 
     # -------------------------
-    # STEP 1: Try RAG (normal flow)
+    # STEP 1: Try RAG
     # -------------------------
     for doc in docs:
         text = doc.page_content
@@ -125,7 +125,7 @@ def planner_agent(docs, query):
                 return course, prereq, text, doc.metadata.get("source")
 
     # -------------------------
-    # STEP 2: FALLBACK → direct file read (ONLY if missing)
+    # STEP 2: FALLBACK → direct file read 
     # -------------------------
     filename = target_code.lower().replace(" ", "") + ".txt"
     path = os.path.join("data", "raw", filename)
@@ -160,7 +160,7 @@ def check_eligibility(completed_courses, prerequisites):
     for part in parts:
         part = part.strip()
 
-        # 🔥 FIX: normalize CSE/EEE format
+        
         part = part.replace("CSE/EEE", "CSE").replace("EEE", "CSE")
 
         if " or " in part.lower():
@@ -280,7 +280,7 @@ def generate_answer(query):
         }
 
     # -------------------------
-    # 4. POLICY QUESTIONS (🔥 FIXED)
+    # 4. POLICY QUESTIONS
     # -------------------------
     if any(word in query.lower() for word in [
         "rule", "rules", "policy", "mandatory", "requirement",

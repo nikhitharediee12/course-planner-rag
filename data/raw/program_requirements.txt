@@ -1,0 +1,33 @@
+Program: Computer Science (BS) – Arizona State University
+
+Description:
+The program provides a strong foundation in theoretical and practical aspects of computer science, including programming, problem-solving, systems, and security. Students gain experience in modern programming languages and critical thinking skills.
+
+Core Structure:
+- Core courses provide foundation in programming, systems, and theory
+- Students develop problem-solving and software design skills
+
+Electives:
+- Students can choose electives in:
+  - Artificial Intelligence
+  - Machine Learning
+  - Robotics
+  - Database Systems
+  - Informatics
+  - Other engineering/science disciplines
+
+Program Flexibility:
+- Students may pursue concentrations such as:
+  - Software Engineering
+  - Cybersecurity
+
+Academic Notes:
+- Program is accredited by ABET
+- Strong emphasis on practical + theoretical knowledge
+- Prepares students for careers in software, systems, and computing fields
+
+Math Requirement:
+- First required math course: MAT 265 (Calculus I)
+
+Source:
+https://degrees.apps.asu.edu/bachelors/major/ASU00/ESCSEBS/computer-science

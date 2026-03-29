@@ -1,0 +1,13 @@
+Course: CSE 355 Introduction to Theoretical Computer Science
+
+Description:
+Introduction to formal language theory and automata, Turing machines, decidability and undecidability, recursive function theory, and introduction to complexity theory.
+
+Prerequisites:
+CSE 310
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

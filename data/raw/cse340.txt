@@ -1,0 +1,13 @@
+Course: CSE 340 Principles of Programming Languages
+
+Description:
+Introduction to language design and implementation. Covers parallel, machine-dependent and declarative features; type theory; specification, recognition, translation, and run-time management.
+
+Prerequisites:
+CSE 240; CSE 310; CSE/EEE 225 or CSE/EEE 226
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

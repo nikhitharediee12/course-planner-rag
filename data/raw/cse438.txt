@@ -1,0 +1,13 @@
+Course: CSE 438 Systems Programming
+
+Description:
+Design and implementation of system-level programs such as editors, file utilities, loaders, assemblers, and schedulers.
+
+Prerequisites:
+CSE 421 or instructor approval
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

@@ -1,0 +1,13 @@
+Course: CSE 471 Introduction to Artificial Intelligence
+
+Description:
+State space search, heuristic methods, game playing, knowledge representation, expert systems, and automated reasoning.
+
+Prerequisites:
+CSE 240; CSE 310
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

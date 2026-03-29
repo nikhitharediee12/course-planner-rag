@@ -1,0 +1,13 @@
+Course: CSE 310 Data Structures and Algorithms II
+
+Description:
+Advanced data structures and algorithms, including stacks, queues, trees (B, B+, AVL), and graphs. Searching for graphs, hashing, external sorting. Lecture, lab.
+
+Prerequisites:
+CSE 210; MAT 243
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

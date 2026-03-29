@@ -1,0 +1,13 @@
+Course: CSE 459 Logic for Computing Scientists I
+
+Description:
+Propositional and first-order logic, proof theory, model theory, automated theorem proving, and logical reasoning for computing.
+
+Prerequisites:
+CSE 355
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

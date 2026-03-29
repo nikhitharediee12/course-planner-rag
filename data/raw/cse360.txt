@@ -1,0 +1,13 @@
+Course: CSE 360 Introduction to Software Engineering
+
+Description:
+Software life cycle models; project management, team development environments and methodologies; software architectures; quality assurance and standards; legal and ethical issues.
+
+Prerequisites:
+CSE 210; CSE 240
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

@@ -1,0 +1,13 @@
+Course: CSE 473 Nonprocedural Programming Languages
+
+Description:
+Functional and logic programming using languages such as Prolog and Lucid. Applications include editors and expert systems.
+
+Prerequisites:
+CSE 355
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

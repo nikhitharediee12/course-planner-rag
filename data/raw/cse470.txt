@@ -1,0 +1,13 @@
+Course: CSE 470 Computer Graphics
+
+Description:
+Display systems, graphics data structures, transformations, interactive graphics, 3D rendering, and hidden surface problems.
+
+Prerequisites:
+CSE 310; MAT 342
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

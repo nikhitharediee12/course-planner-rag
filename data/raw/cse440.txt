@@ -1,0 +1,13 @@
+Course: CSE 440 Compiler Construction I
+
+Description:
+Introduction to programming language implementation. Covers compilation, interpretation, translation, lexical analysis, semantic analysis, optimization, and code generation.
+
+Prerequisites:
+CSE 340; CSE 355
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

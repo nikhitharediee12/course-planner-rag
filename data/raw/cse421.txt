@@ -1,0 +1,13 @@
+Course: CSE 421 Microprocessor System Design I
+
+Description:
+Assembly-language programming and logical hardware design using 8-bit microprocessors and microcontrollers. Covers digital system design fundamentals, reliability, and social/legal implications.
+
+Prerequisites:
+CSE/EEE 225 or CSE/EEE 226
+
+Credits:
+4
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

@@ -1,0 +1,13 @@
+Course: CSE 428 Computer-Aided Processes
+
+Description:
+Hardware and software considerations for computerized manufacturing systems. Focus on automatic inspection, numerical control, robotics, and integrated manufacturing systems.
+
+Prerequisites:
+CSE 330
+
+Credits:
+3
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

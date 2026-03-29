@@ -1,0 +1,13 @@
+Course: CSE 422 Microprocessor System Design II
+
+Description:
+Design of microcomputer systems using modern logic and microcomputer components. Requires assembly language programming.
+
+Prerequisites:
+CSE 421
+
+Credits:
+4
+
+Source:
+https://catalog.asu.edu/sites/g/files/litvpz4586/files/shared/archives/1996-1998/courses/cse-ug.html

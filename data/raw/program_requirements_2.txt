@@ -1,0 +1,32 @@
+Program: Computer Science (BS) – Advanced Study Focus
+
+Description:
+This variation of the Computer Science program emphasizes advanced coursework and specialization in high-demand computing areas such as artificial intelligence, systems, and data management.
+
+Core Requirements:
+- Foundational courses in programming, data structures, and algorithms
+- Systems courses including operating systems and computer architecture
+- Theory courses such as automata and computational complexity
+
+Electives:
+Students must complete upper-division electives from areas such as:
+- Artificial Intelligence
+- Machine Learning
+- Computer Networks
+- Database Systems
+- Software Engineering
+
+Credit Requirements:
+- Minimum total credits required: approximately 120
+- Upper-division courses required for specialization
+
+Academic Rules:
+- Students must complete prerequisite courses before enrolling in advanced courses
+- Minimum passing grade required in core courses
+- Course sequencing must follow prerequisite chains
+
+Outcome:
+Prepares students for advanced roles in software engineering, research, and specialized computing domains.
+
+Source:
+https://degrees.apps.asu.edu/bachelors/major/ASU00/ESCSEBS/computer-science
